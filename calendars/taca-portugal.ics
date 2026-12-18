@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GDESSA Barreiro//FPB Calendar//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GDESSA Barreiro — Taça de Portugal
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:07662ae04b01e92bc406@gdessa
+DTSTAMP:20261218T124228Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:🚌 Clube União Sportiva vs GDESSA Barreiro
+LOCATION:Pavilhão Desportivo Sidónio Serpa \,Ponta Delgada Taça de Portugal Feminina
+DESCRIPTION:GDESSA Barreiro\\nCompetição: taca-portugal\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=426374
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=426374
+END:VEVENT
+END:VCALENDAR
