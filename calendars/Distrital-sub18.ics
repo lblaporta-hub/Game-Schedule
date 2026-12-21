@@ -8,8 +8,118 @@ X-WR-TIMEZONE:Europe/Lisbon
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ff859ff6250e22481c02@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261003T110000
+DTEND;TZID=Europe/Lisbon:20261003T130000
+SUMMARY:🚌 ABC Santo André vs GDESSA — 11:00
+LOCATION:Pavilhão Municipal Padre Amadeu Pinto \,Vila Nova de Santo André Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418275
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418275
+END:VEVENT
+BEGIN:VEVENT
+UID:8a81d74b3cbb976f11a2@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261010T113000
+DTEND;TZID=Europe/Lisbon:20261010T133000
+SUMMARY:🏠 GDESSA vs BAC — 11:30
+LOCATION:Pavilhão Municipal Prof Luís de Carvalho \,Cidade Sol - Santo António da Charneca Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418278
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418278
+END:VEVENT
+BEGIN:VEVENT
+UID:12ac841b6932b9e3e124@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261021T203000
+DTEND;TZID=Europe/Lisbon:20261021T223000
+SUMMARY:🏠 GDESSA "B" vs GDESSA — 20:30
+LOCATION:Pavilhão Escola Secundária de Santo André \,Barreiro Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418282
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418282
+END:VEVENT
+BEGIN:VEVENT
+UID:63b54aec066e6e6112ce@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261114T163000
+DTEND;TZID=Europe/Lisbon:20261114T183000
+SUMMARY:🚌 Scalipus CS vs GDESSA — 16:30
+LOCATION:Pavilhão Municipal Aranguêz \,Setúbal Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418289
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418289
+END:VEVENT
+BEGIN:VEVENT
+UID:171a3785302390cf3193@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261128T113000
+DTEND;TZID=Europe/Lisbon:20261128T133000
+SUMMARY:🏠 GDESSA vs ABC Santo André — 11:30
+LOCATION:Pavilhão Municipal Prof Luís de Carvalho \,Cidade Sol - Santo António da Charneca Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418296
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418296
+END:VEVENT
+BEGIN:VEVENT
+UID:35274aaa4f794e01e95c@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261201T113000
+DTEND;TZID=Europe/Lisbon:20261201T133000
+SUMMARY:🚌 BAC vs GDESSA — 11:30
+LOCATION:Pavilhão Municipal do Laranjeiro \,Laranjeiro Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418299
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418299
+END:VEVENT
+BEGIN:VEVENT
+UID:e4455b5ecaaeea617f5f@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261204T210000
+DTEND;TZID=Europe/Lisbon:20261204T230000
+SUMMARY:🏠 GDESSA vs GDESSA "B" — 21:00
+LOCATION:Pavilhão Escola Secundária de Santo André \,Barreiro Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418303
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418303
+END:VEVENT
+BEGIN:VEVENT
+UID:fee703129210ecbfe64c@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261207T210000
+DTEND;TZID=Europe/Lisbon:20261207T230000
+SUMMARY:🏠 GDESSA vs Académica PN — 21:00
+LOCATION:Pavilhão Escola Secundária de Santo André \,Barreiro Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418285
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418285
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a74f2d708d3109524b@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261208T163000
+DTEND;TZID=Europe/Lisbon:20261208T183000
+SUMMARY:🚌 Montijo Basket Associação vs GDESSA — 16:30
+LOCATION:Pavilhão Municipal nº 1 do Montijo \,Montijo Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418292
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418292
+END:VEVENT
+BEGIN:VEVENT
+UID:0517a492d4c5d9e0e759@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261212T150000
+DTEND;TZID=Europe/Lisbon:20261212T170000
+SUMMARY:🚌 Académica PN vs GDESSA — 15:00
+LOCATION:Pavilhão Municipal Palmela \,Palmela Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418306
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418306
+END:VEVENT
+BEGIN:VEVENT
+UID:ec2aef0d4e36b179e530@gdessa
+DTSTAMP:20261221T151517Z
+DTSTART;TZID=Europe/Lisbon:20261219T113000
+DTEND;TZID=Europe/Lisbon:20261219T133000
+SUMMARY:🏠 GDESSA vs Montijo Basket Associação — 11:30
+LOCATION:Pavilhão Municipal Prof Luís de Carvalho \,Cidade Sol - Santo António da Charneca Campeonato Distrital de Sub18 Femininos
+DESCRIPTION:GDESSA Barreiro\\nCompetição: Distrital-sub18\\nÉpoca: 2026/27\\nFPB: https://www.fpb.pt/ficha-de-jogo?internalID=418313
+URL:https://www.fpb.pt/ficha-de-jogo?internalID=418313
+END:VEVENT
+BEGIN:VEVENT
 UID:0b5c76a6291a8725344b@gdessa
-DTSTAMP:20261220T121222Z
+DTSTAMP:20261221T151517Z
 DTSTART;TZID=Europe/Lisbon:20261220T163000
 DTEND;TZID=Europe/Lisbon:20261220T183000
 SUMMARY:🏠 GDESSA vs Scalipus CS — 16:30
